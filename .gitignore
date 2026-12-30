@@ -34,3 +34,6 @@ state/options/
 
 # Local Claude Code settings (developer-machine-specific, references local paths)
 .claude/
+
+# macOS
+.DS_Store
